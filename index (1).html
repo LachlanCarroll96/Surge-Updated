@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surge — Sports Photography & Videography, Brisbane</title>
+<meta name="description" content="Surge is a Brisbane-based sports photography and videography studio working with brands and teams across sport, hospitality and corporate.">
+
+<!-- ════════════════════════════════════════════════════════════════════════
+     FONTS  (you don't need to touch this)
+     ════════════════════════════════════════════════════════════════════════ -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script>
+/* ╔══════════════════════════════════════════════════════════════════════════╗
+   ║                                                                            ║
+   ║   📝  EDIT YOUR WEBSITE HERE — THIS IS THE ONLY PART YOU NEED TO CHANGE     ║
+   ║                                                                            ║
+   ║   Everything below this block is layout you never have to touch.           ║
+   ║   To change a headline, a service, a project, a video or your email,       ║
+   ║   just edit the text between the "quote marks" in this block, then save.   ║
+   ║   Vercel will rebuild your site automatically in about 30 seconds.         ║
+   ║                                                                            ║
+   ╚══════════════════════════════════════════════════════════════════════════╝ */
+
+const CONTENT = {
+
+  /* ── BRAND ──────────────────────────────────────────────────────────────
+     Your business name (shows top-left and in the footer). */
+  brandName: "SURGE",
+
+  /* ── NAVIGATION ─────────────────────────────────────────────────────────
+     The menu links. Leave these unless you rename a section. */
+  nav: ["Work", "Showreel", "Services", "Contact"],
+
+  /* ── HERO (the first thing visitors see) ────────────────────────────────
+     eyebrow  = the small label above the big headline
+     line1/2  = the big headline (split over two lines)
+     intro    = the sentence underneath
+     ctaLabel = the button text */
+  hero: {
+    eyebrow: "Brisbane · Sport · Brand · Story",
+    line1: "Motion and stillness",
+    line2: "for brands that move.",
+    intro: "Surge is a Brisbane sports photography and videography studio. We make the kind of work that makes teams, brands and athletes look like the real thing, because they are.",
+    ctaLabel: "View the showreel",
+  },
+
+  /* ── CLIENT TICKER ──────────────────────────────────────────────────────
+     Two ways to show clients. If you add logo files to clientLogos below,
+     the scrolling strip shows your LOGOS. If clientLogos is left empty,
+     it falls back to the plain text names in `clients`.
+
+     To use logos: upload your PNGs to the repo, then list each filename here,
+     e.g.  "nike.png", "adidas.png"  (white/transparent PNGs look best). */
+  clientLogos: [
+    "auscycling.png",
+    "bondi-pure.png",
+    "dazn.png",
+    "dolphins.png",
+    "kayo.png",
+    "7plus.png",
+    "mrb.png",
+    "no-limit.png",
+    "qas.png",
+    "zoggs.png",
+  ],
+  clients: ["Nike", "Adidas", "Brisbane Lions", "Puma", "Queensland Reds", "ASICS", "Red Bull"],
+
+  /* ── SHOWREEL ───────────────────────────────────────────────────────────
+     Curated to THREE reels: one hero + two secondary (this was the plan).
+     vimeoId = the number at the end of a Vimeo URL.
+        e.g. for vimeo.com/123456789  the id is  "123456789"
+     Click a secondary reel to swap it into the big player. */
+  showreel: {
+    eyebrow: "— 2026 Showreel",
+    heading: "Three sides of Surge.",
+    hero:    { vimeoId: "76979871", title: "Surge — 2026 Reel",        label: "Hero Reel · Sport" },
+    second:  { vimeoId: "57749100", title: "Brand Film — Two Birds",   label: "Brand · Hospitality" },
+    third:   { vimeoId: "22439234", title: "Corporate — AusCycling",   label: "Corporate · Events" },
+  },
+
+  /* ── SERVICES ───────────────────────────────────────────────────────────
+     Add or remove a service by copying or deleting a { ... } block.
+     Keep a comma after each closing } except possibly the last. */
+  services: [
+    { no: "01", title: "Brand and Founder Videography & Photography",  body: "Match day, training and studio. Fast, frame-accurate work for clubs, leagues and athletes who need imagery that earns its place on a brand channel." },
+    { no: "02", title: "Corporate and Trade Videography & Photography",   body: "Films that sell a feeling. From hero brand pieces to social-first cutdowns, built around the story you're actually trying to tell." },
+    { no: "03", title: "Sports and Events Videography & Photography",  body: "Conferences, launches and partner activations covered end to end, with same-week delivery when you need the content while it's still hot." },
+  ],
+
+  /* ── PHOTO GALLERY ──────────────────────────────────────────────────────
+     A clean image gallery — no captions, the photos speak for themselves.
+     Each line is one photo filename (the order here is the display order).
+     To add a photo: optimise it for web, upload to the repo, add its
+     filename to the list. To reorder, just move the lines around.
+     (If you ever want captions back on these, let me know.) */
+  gallery: [
+    "gallery-03.jpg",
+    "gallery-01.jpg",
+    "gallery-05.jpg",
+    "gallery-02.jpg",
+    "gallery-06.jpg",
+    "gallery-04.jpg",
+    "gallery-07.jpg",
+    "gallery-09.jpg",
+    "gallery-08.jpg",
+  ],
+
+  /* ── CONTACT ────────────────────────────────────────────────────────────
+     email     = where the form sends and your display email
+     formKey   = your Web3Forms access key (free at web3forms.com).
+                 Until you paste a real key here, the form will just confirm
+                 on screen without actually sending — fine for testing.
+     instagram / vimeo / linkedin = your full profile URLs */
+  contact: {
+    heading: "Let's make something that moves.",
+    body: "Tell us about the project, team, brand, shoot or event. We'll come back within a day.",
+    email: "hello@surgecreative.com.au",
+    formKey: "YOUR_WEB3FORMS_KEY_HERE",
+    instagram: "https://instagram.com/",
+    vimeo: "https://vimeo.com/",
+    linkedin: "https://linkedin.com/",
+  },
+
+  /* ── FOOTER ─────────────────────────────────────────────────────────────
+     The little line at the very bottom. */
+  footerNote: "Surge Creative · Brisbane, Australia",
+};
+
+/* ╔══════════════════════════════════════════════════════════════════════════╗
+   ║   ⛔  END OF THE EDITABLE PART. You don't need to change anything below.    ║
+   ╚══════════════════════════════════════════════════════════════════════════╝ */
+</script>
+
+<style>
+/* ─────────────────────────  DESIGN TOKENS  ───────────────────────── */
+:root{
+  --brown:   #3A2616;
+  --brown-2: #4B3120;
+  --sand:    #C8B49A;
+  --champ:   #E8D5A3;
+  --cream:   #FAF8F5;
+  --cream-2: #F2ECE2;
+  --line:    rgba(58,38,22,.14);
+  --serif: "Fraunces", Georgia, serif;
+  --sans:  "Archivo", system-ui, sans-serif;
+}
+
+*{ margin:0; padding:0; box-sizing:border-box; }
+html{ scroll-behavior:smooth; }
+body{
+  background:var(--cream);
+  color:var(--brown);
+  font-family:var(--sans);
+  font-weight:400;
+  line-height:1.5;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+/* film-grain atmosphere */
+body::after{
+  content:""; position:fixed; inset:0; z-index:9998; pointer-events:none;
+  opacity:.05; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+::selection{ background:var(--champ); color:var(--brown); }
+
+.wrap{ max-width:1180px; margin:0 auto; padding:0 32px; }
+@media(max-width:640px){ .wrap{ padding:0 22px; } }
+
+/* ─────────────────────────  NAV  ───────────────────────── */
+nav{ position:fixed; top:0; left:0; right:0; z-index:100;
+  display:flex; align-items:center; justify-content:space-between;
+  padding:22px 32px; mix-blend-mode:difference; }
+nav .brand{ font-family:var(--serif); font-size:21px; letter-spacing:.22em;
+  font-weight:500; color:#fff; }
+nav .links{ display:flex; gap:30px; }
+nav .links a{ color:#fff; text-decoration:none; font-size:11px; letter-spacing:.18em;
+  text-transform:uppercase; opacity:.85; transition:opacity .2s; }
+nav .links a:hover{ opacity:1; }
+@media(max-width:640px){ nav .links{ display:none; } nav{ padding:18px 22px; } }
+
+/* ─────────────────────────  HERO  ───────────────────────── */
+header{ min-height:100vh; display:flex; align-items:center; position:relative;
+  background:radial-gradient(120% 90% at 80% 10%, var(--cream-2), var(--cream) 60%); }
+.eyebrow{ font-size:11px; letter-spacing:.32em; text-transform:uppercase;
+  color:var(--sand); margin-bottom:30px; }
+header h1{ font-family:var(--serif); font-weight:300;
+  font-size:clamp(2.7rem,7.5vw,6.2rem); line-height:.98; letter-spacing:-.02em;
+  font-optical-sizing:auto; }
+header h1 em{ font-style:italic; color:var(--brown-2); }
+header .intro{ max-width:520px; margin-top:34px; font-size:clamp(1rem,1.4vw,1.15rem);
+  color:rgba(58,38,22,.72); line-height:1.65; }
+.btn{ display:inline-flex; align-items:center; gap:12px; margin-top:42px;
+  padding:15px 30px; background:var(--brown); color:var(--cream);
+  text-decoration:none; font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+  border-radius:50px; transition:transform .3s, background .3s; }
+.btn:hover{ transform:translateY(-3px); background:var(--brown-2); }
+.btn .arr{ transition:transform .3s; }
+.btn:hover .arr{ transform:translateX(5px); }
+.scroll-dot{ position:absolute; bottom:36px; left:50%; transform:translateX(-50%);
+  width:1px; height:54px; background:var(--line); overflow:hidden; }
+.scroll-dot::after{ content:""; position:absolute; inset:0; background:var(--brown);
+  animation:drip 2.2s infinite; }
+@keyframes drip{ 0%{transform:translateY(-100%)} 60%,100%{transform:translateY(100%)} }
+
+/* ─────────────────────────  TICKER  ───────────────────────── */
+.ticker{ background:#241712; border-top:1px solid rgba(232,213,163,.14);
+  border-bottom:1px solid rgba(232,213,163,.14);
+  padding:30px 0; overflow:hidden; white-space:nowrap; }
+.ticker-track{ display:inline-flex; align-items:center; gap:70px; animation:scroll 32s linear infinite; }
+.ticker:hover .ticker-track{ animation-play-state:paused; }
+.ticker span{ font-family:var(--serif); font-style:italic; font-size:1.7rem;
+  color:rgba(58,38,22,.4); }
+.ticker span::after{ content:"·"; margin-left:64px; color:var(--sand); }
+.ticker .logo{ height:44px; width:auto; object-fit:contain; opacity:.85;
+  transition:opacity .3s; }
+.ticker .logo:hover{ opacity:1; }
+@keyframes scroll{ to{ transform:translateX(-50%); } }
+
+/* ─────────────────────────  SECTION SHELL  ───────────────────────── */
+section{ padding:120px 0; }
+.sec-head{ display:flex; align-items:baseline; gap:16px; margin-bottom:60px; }
+.sec-head .lbl{ font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:var(--sand); }
+.sec-head h2{ font-family:var(--serif); font-weight:300;
+  font-size:clamp(1.9rem,4vw,3.2rem); line-height:1.05; letter-spacing:-.01em; }
+
+/* ─────────────────────────  SHOWREEL  ───────────────────────── */
+#showreel{ background:var(--brown); color:var(--cream); }
+#showreel .lbl{ color:var(--champ); }
+#showreel h2{ color:var(--cream); }
+.reel-main{ position:relative; aspect-ratio:16/9; border-radius:14px; overflow:hidden;
+  background:#000; box-shadow:0 40px 80px -30px rgba(0,0,0,.6); }
+.reel-main iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
+.reel-thumbs{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:18px; }
+.reel-thumb{ display:flex; align-items:center; gap:16px; padding:18px 22px;
+  border:1px solid rgba(232,213,163,.22); border-radius:12px;
+  transition:background .3s, border-color .3s; }
+.reel-thumb:hover, .reel-thumb.active{ background:rgba(232,213,163,.08); border-color:var(--champ); }
+.reel-thumb .play{ width:34px; height:34px; flex:none; border-radius:50%;
+  border:1px solid var(--champ); display:grid; place-items:center; }
+.reel-thumb .play::after{ content:""; border-left:8px solid var(--champ);
+  border-top:5px solid transparent; border-bottom:5px solid transparent; margin-left:2px; }
+.reel-thumb .t-lbl{ font-size:10px; letter-spacing:.2em; text-transform:uppercase;
+  color:var(--champ); margin-bottom:5px; }
+.reel-thumb .t-name{ font-family:var(--serif); font-size:1.05rem; }
+@media(max-width:640px){ .reel-thumbs{ grid-template-columns:1fr; } }
+
+/* ─────────────────────────  SERVICES  ───────────────────────── */
+.svc{ display:grid; grid-template-columns:80px 1fr; gap:30px; padding:38px 0;
+  border-top:1px solid var(--line); transition:padding-left .35s; }
+.svc:last-child{ border-bottom:1px solid var(--line); }
+.svc:hover{ padding-left:14px; }
+.svc .no{ font-family:var(--serif); font-style:italic; font-size:1.4rem; color:var(--sand); }
+.svc h3{ font-family:var(--serif); font-weight:400; font-size:clamp(1.5rem,2.6vw,2.1rem);
+  margin-bottom:12px; }
+.svc p{ max-width:560px; color:rgba(58,38,22,.7); line-height:1.7; }
+
+/* ─────────────────────────  PORTFOLIO  ───────────────────────── */
+#work{ background:var(--cream-2); }
+.gallery{ column-count:3; column-gap:20px; }
+.gphoto{ break-inside:avoid; margin:0 0 20px; border-radius:12px; overflow:hidden;
+  position:relative; background:var(--cream-2); }
+.gphoto img{ width:100%; display:block; transition:transform .7s cubic-bezier(.2,.8,.2,1); }
+.gphoto:hover img{ transform:scale(1.05); }
+.gphoto::after{ content:""; position:absolute; inset:0; background:var(--brown);
+  opacity:0; transition:opacity .4s; pointer-events:none; mix-blend-mode:multiply; }
+.gphoto:hover::after{ opacity:.12; }
+@media(max-width:880px){ .gallery{ column-count:2; } }
+@media(max-width:560px){ .gallery{ column-count:1; } }
+
+/* ─────────────────────────  CONTACT  ───────────────────────── */
+#contact{ background:var(--brown); color:var(--cream); }
+#contact .lbl{ color:var(--champ); }
+.contact-grid{ display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:start; }
+#contact h2{ font-family:var(--serif); font-weight:300; color:var(--cream);
+  font-size:clamp(2rem,4vw,3.1rem); line-height:1.06; margin-bottom:20px; }
+#contact .c-body{ color:rgba(250,248,245,.72); line-height:1.7; max-width:380px; }
+#contact .c-email{ display:inline-block; margin-top:30px; font-family:var(--serif);
+  font-style:italic; font-size:1.3rem; color:var(--champ); text-decoration:none;
+  border-bottom:1px solid rgba(232,213,163,.4); padding-bottom:3px; }
+.form-row{ margin-bottom:20px; }
+.form-row input, .form-row textarea, .form-row select{ width:100%; background:transparent;
+  border:0; border-bottom:1px solid rgba(232,213,163,.3); color:var(--cream);
+  padding:14px 0; font-family:var(--sans); font-size:1rem; outline:none;
+  transition:border-color .3s; }
+.form-row input:focus, .form-row textarea:focus, .form-row select:focus{ border-color:var(--champ); }
+.form-row input::placeholder, .form-row textarea::placeholder{ color:rgba(250,248,245,.4); }
+.form-row select{ color:rgba(250,248,245,.6); }
+.form-row select option{ background:var(--brown); color:var(--cream); }
+.form-row textarea{ resize:vertical; min-height:80px; }
+.submit{ margin-top:14px; padding:15px 34px; background:var(--champ); color:var(--brown);
+  border:0; border-radius:50px; font-family:var(--sans); font-size:12px; letter-spacing:.14em;
+  text-transform:uppercase; transition:transform .3s, background .3s; }
+.submit:hover{ transform:translateY(-3px); background:var(--cream); }
+.form-msg{ margin-top:18px; font-size:.85rem; color:var(--champ); min-height:1.2em; }
+@media(max-width:760px){ .contact-grid{ grid-template-columns:1fr; gap:46px; } }
+
+/* ─────────────────────────  FOOTER  ───────────────────────── */
+footer{ background:var(--brown); color:var(--cream); padding:46px 0;
+  border-top:1px solid rgba(232,213,163,.16); }
+.foot{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:18px; }
+.foot .fb{ font-family:var(--serif); letter-spacing:.22em; }
+.foot .fs{ display:flex; gap:26px; }
+.foot .fs a{ color:var(--champ); text-decoration:none; font-size:11px;
+  letter-spacing:.16em; text-transform:uppercase; opacity:.8; transition:opacity .2s; }
+.foot .fs a:hover{ opacity:1; }
+.foot .fn{ font-size:11px; letter-spacing:.1em; color:rgba(250,248,245,.5); }
+
+/* ─────────────────────────  SCROLL REVEAL  ───────────────────────── */
+.reveal{ opacity:0; transform:translateY(26px); transition:opacity .9s, transform .9s; }
+.reveal.in{ opacity:1; transform:none; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="brand" id="navBrand">SURGE</div>
+  <div class="links" id="navLinks"></div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow reveal" id="heroEyebrow"></div>
+    <h1 class="reveal" id="heroTitle"></h1>
+    <p class="intro reveal" id="heroIntro"></p>
+    <a href="#showreel" class="btn reveal" id="heroCta"></a>
+  </div>
+  <div class="scroll-dot"></div>
+</header>
+
+<div class="ticker"><div class="ticker-track" id="ticker"></div></div>
+
+<section id="showreel">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="lbl" id="reelLbl"></span>
+      <h2 id="reelHeading"></h2>
+    </div>
+    <div class="reveal">
+      <div class="reel-main"><iframe id="reelMain" allow="autoplay; fullscreen" allowfullscreen></iframe></div>
+      <div class="reel-thumbs" id="reelThumbs"></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="lbl">— What we do</span><h2>Built for the brief.</h2></div>
+    <div id="svcList"></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="lbl">— Selected work</span><h2>Frames that linger.</h2></div>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="lbl">— Get in touch</span></div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <h2 id="cHeading"></h2>
+        <p class="c-body" id="cBody"></p>
+        <a class="c-email" id="cEmail" href="#"></a>
+      </div>
+      <form class="reveal" id="contactForm">
+        <div class="form-row"><input type="text" name="name" placeholder="Your name" required></div>
+        <div class="form-row"><input type="email" name="email" placeholder="Email" required></div>
+        <div class="form-row">
+          <select name="project_type">
+            <option>Project type…</option>
+            <option>Brand and Founder</option>
+            <option>Corporate and Trade</option>
+            <option>Sports and Events</option>
+            <option>Something else</option>
+          </select>
+        </div>
+        <div class="form-row"><textarea name="message" placeholder="Tell us about it" required></textarea></div>
+        <button type="submit" class="submit">Send enquiry</button>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <div class="fb" id="footBrand"></div>
+    <div class="fs" id="footSocial"></div>
+    <div class="fn" id="footNote"></div>
+  </div>
+</footer>
+
+<script>
+/* ─────  RENDER FROM CONTENT (layout logic — no edits needed)  ───── */
+const C = CONTENT;
+const $ = id => document.getElementById(id);
+
+// brand
+$("navBrand").textContent = C.brandName;
+$("footBrand").textContent = C.brandName;
+$("footNote").textContent = C.footerNote;
+
+// nav
+$("navLinks").innerHTML = C.nav.map(n =>
+  `<a href="#${n.toLowerCase()}">${n}</a>`).join("");
+
+// hero
+$("heroEyebrow").textContent = C.hero.eyebrow;
+$("heroTitle").innerHTML = `${C.hero.line1}<br><em>${C.hero.line2}</em>`;
+$("heroIntro").textContent = C.hero.intro;
+$("heroCta").innerHTML = `${C.hero.ctaLabel} <span class="arr">→</span>`;
+
+// ticker (doubled so the loop is seamless). Logos if provided, else text names.
+let t;
+if (C.clientLogos && C.clientLogos.length){
+  t = C.clientLogos.map(src => `<img class="logo" src="${src}" alt="">`).join("");
+} else {
+  t = C.clients.map(c => `<span>${c}</span>`).join("");
+}
+$("ticker").innerHTML = t + t;
+
+// showreel
+const SR = C.showreel;
+$("reelLbl").textContent = SR.eyebrow;
+$("reelHeading").textContent = SR.heading;
+const vurl = id => `https://player.vimeo.com/video/${id}?title=0&byline=0&portrait=0`;
+$("reelMain").src = vurl(SR.hero.vimeoId);
+$("reelThumbs").innerHTML = [SR.second, SR.third].map((r,i) =>
+  `<div class="reel-thumb" data-id="${r.vimeoId}">
+     <div class="play"></div>
+     <div><div class="t-lbl">${r.label}</div><div class="t-name">${r.title}</div></div>
+   </div>`).join("");
+document.querySelectorAll(".reel-thumb").forEach(el =>
+  el.addEventListener("click", () => {
+    $("reelMain").src = vurl(el.dataset.id) + "&autoplay=1";
+    document.querySelectorAll(".reel-thumb").forEach(x => x.classList.remove("active"));
+    el.classList.add("active");
+  }));
+
+// services
+$("svcList").innerHTML = C.services.map(s =>
+  `<div class="svc reveal"><div class="no">${s.no}</div>
+     <div><h3>${s.title}</h3><p>${s.body}</p></div></div>`).join("");
+
+// portfolio
+$("gallery").innerHTML = C.gallery.map(src =>
+  `<div class="gphoto reveal"><img src="${src}" alt="Surge photography" loading="lazy"></div>`
+).join("");
+
+// contact
+$("cHeading").textContent = C.contact.heading;
+$("cBody").textContent = C.contact.body;
+$("cEmail").textContent = C.contact.email;
+$("cEmail").href = "mailto:" + C.contact.email;
+$("footSocial").innerHTML =
+  `<a href="${C.contact.instagram}" target="_blank">Instagram</a>
+   <a href="${C.contact.vimeo}" target="_blank">Vimeo</a>
+   <a href="${C.contact.linkedin}" target="_blank">LinkedIn</a>`;
+
+// form (Web3Forms — works once you paste a real key in CONTENT.contact.formKey)
+$("contactForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const msg = $("formMsg");
+  const key = C.contact.formKey;
+  if (!key || key === "YOUR_WEB3FORMS_KEY_HERE"){
+    msg.textContent = "Sent ✓  (demo mode — add your Web3Forms key to send for real)";
+    e.target.reset(); return;
+  }
+  msg.textContent = "Sending…";
+  const data = Object.fromEntries(new FormData(e.target));
+  data.access_key = key;
+  try{
+    const r = await fetch("https://api.web3forms.com/submit", {
+      method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(data)});
+    msg.textContent = r.ok ? "Thanks — we'll be in touch within a day ✓" : "Something went wrong. Email us directly.";
+    if (r.ok) e.target.reset();
+  }catch{ msg.textContent = "Network error. Please email us directly."; }
+});
+
+/* ─────  scroll reveal  ───── */
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+}), { threshold:.12 });
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
